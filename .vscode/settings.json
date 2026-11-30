@@ -1,0 +1,61 @@
+{
+    // ---------- 編譯器 ----------
+    "C_Cpp.default.compilerPath": "C:/Users/ACER/AppData/Local/Microsoft/WinGet/Packages/BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe/mingw64/bin/g++.exe",
+    "C_Cpp.default.cppStandard": "c++17",
+    "C_Cpp.default.cStandard": "c17",
+    "C_Cpp.default.intelliSenseMode": "windows-gcc-x64",
+    "C_Cpp.intelliSenseEngine": "default",
+    "C_Cpp.errorSquiggles": "enabled",
+    "C_Cpp.autocompleteAddParentheses": true,
+
+    // ---------- 檔案 / 編碼 ----------
+    "files.encoding": "utf8",
+    "files.eol": "\n",
+    "files.autoGuessEncoding": true,
+    "files.trimTrailingWhitespace": true,
+    "files.insertFinalNewline": true,
+
+    // ---------- 編輯器 ----------
+    "editor.fontSize": 15,
+    "editor.fontFamily": "Consolas, 'Cascadia Mono', 'Microsoft YaHei', monospace",
+    "editor.tabSize": 4,
+    "editor.insertSpaces": true,
+    "editor.renderWhitespace": "none",
+    "editor.minimap.enabled": false,
+    "editor.bracketPairColorization.enabled": true,
+    "editor.guides.indentation": true,
+    "editor.suggest.snippetsPreventQuickSuggestions": false,
+    "editor.formatOnSave": false,
+    "editor.formatOnType": false,
+    "editor.rulers": [100],
+    "editor.wordWrap": "off",
+
+    // ---------- 自動儲存：必須開啟，否則貼上後關掉分頁 = 全部消失 ----------
+    "files.autoSave": "afterDelay",
+    "files.autoSaveDelay": 1000,
+
+    // ---------- 終端機 ----------
+    "terminal.integrated.defaultProfile.windows": "PowerShell",
+    "terminal.integrated.fontSize": 14,
+    "terminal.integrated.cwd": "${workspaceFolder}",
+
+    // ---------- 檔案總管 ----------
+    "files.exclude": {
+        "**/*.exe": true,
+        "**/*.o": true,
+        "**/.git": true
+    },
+    "explorer.compactFolders": false,
+
+    // ---------- C++ 專用 ----------
+    "[cpp]": {
+        "editor.tabSize": 4,
+        "editor.quickSuggestions": {
+            "comments": "off",
+            "strings": "off",
+            "other": "on"
+        }
+    },
+    "C_Cpp.vcpkg.enabled": false,
+    "C_Cpp.default.browse.path": ["${workspaceFolder}"]
+}

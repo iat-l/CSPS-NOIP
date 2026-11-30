@@ -1,0 +1,6 @@
+# compiled artefacts
+*.exe
+*.o
+*.out
+*.in
+*.ans
