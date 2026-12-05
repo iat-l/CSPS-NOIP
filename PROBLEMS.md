@@ -3,7 +3,7 @@
 **What to solve next.** The year map is [STUDY-PLAN.md](STUDY-PLAN.md); this file is the
 working checklist. Solve on Luogu, save the AC code to `solutions/P<id>_<title>.cpp`.
 
-Last updated: 30 Nov 2026 · **audit complete, 8/8** · next milestone: **MOIS 2027, ~mid-March**
+Last updated: 5 Dec 2026 · **audit complete, 8/8** · next milestone: **MOIS 2027, ~mid-March**
 
 ---
 
@@ -15,13 +15,13 @@ unfamiliar, not you.
 
 | | Problem | 難度 | What it drills |
 |---|---|---|---|
-| ☐ | [P2249 查找](https://www.luogu.com.cn/problem/P2249) | 普及- | binary search mechanics — warm-up |
+| ✅ | [P2249 查找](https://www.luogu.com.cn/problem/P2249) | 普及- | binary search mechanics — warm-up |
 | ☐ | [P1182 数列分段 Section II](https://www.luogu.com.cn/problem/P1182) | 普及/提高- | **binary search on the answer** |
 | ☐ | [P2678 跳石头](https://www.luogu.com.cn/problem/P2678) | 普及/提高- | **binary search on the answer** |
 | ☐ | [P1024 一元三次方程求解](https://www.luogu.com.cn/problem/P1024) | 普及- | binary search over reals |
 | ☐ | [P3397 地毯](https://www.luogu.com.cn/problem/P3397) | 普及- | **difference array, 2-D** |
-| ☐ | [P5019 铺设道路](https://www.luogu.com.cn/problem/P5019) | 普及/提高- | **difference array / greedy** |
-| ☐ | [P3817 小A的糖果](https://www.luogu.com.cn/problem/P3817) | 普及- | greedy — cool-down |
+| ✅ | [P5019 铺设道路](https://www.luogu.com.cn/problem/P5019) | 普及/提高- | **difference array / greedy** |
+| ✅ | [P3817 小A的糖果](https://www.luogu.com.cn/problem/P3817) | 普及- | greedy — cool-down |
 | ☐ | [P1309 瑞士轮](https://www.luogu.com.cn/problem/P1309) | 普及/提高- | sorting under repeated updates |
 
 **Two blocks plus a cool-down.** 1–4 are binary search (one idea, four costumes).
@@ -64,7 +64,7 @@ Detailed per-week problem lists for every phase: [STUDY-PLAN.md §6](STUDY-PLAN.
 
 ---
 
-## Done — 9 solutions
+## Done — 12 solutions
 
 | Date | Problem | 難度 | Result | What it taught |
 |---|---|---|---|---|
@@ -77,6 +77,9 @@ Detailed per-week problem lists for every phase: [STUDY-PLAN.md §6](STUDY-PLAN.
 | 11-29 | [P1873 砍树](https://www.luogu.com.cn/problem/P1873) | 普及- | 70 → **AC 100** | `int wood` 溢出（上限 4×10¹¹）。自己改成 `long long` |
 | 11-30 | [P1102 A-B 数对](https://www.luogu.com.cn/problem/P1102) | 普及- | 邏輯正確 | `unordered_map` 計數方向對 |
 | 11-30 | [P1094 纪念品分组](https://www.luogu.com.cn/problem/P1094) | 普及- | **AC** | 排序 + 雙指針，與最大匹配對拍全過 |
+| 12-05 | [P3817 小A的糖果](https://www.luogu.com.cn/problem/P3817) | 普及- | **AC** | 貪心：差值優先從後一個拿走；對拍 DP 80 組全過 |
+| 12-05 | [P5019 铺设道路](https://www.luogu.com.cn/problem/P5019) | 普及/提高- | **AC** | 差分和；對拍模擬 150 組全過 |
+| 12-05 | [P2249 查找](https://www.luogu.com.cn/problem/P2249) | 普及- | AC（有隱藏 bug） | 手寫二分正確；但 `l<n-1` 應為 `l<n`，查詢等於最大值時回 -1 |
 
 ---
 
